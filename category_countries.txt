@@ -3,7 +3,7 @@ Albania
 Algeria
 Andorra
 Angola
-Antigua & Deps
+Antigua and Barbuda
 Argentina
 Armenia
 Australia
@@ -19,41 +19,41 @@ Belize
 Benin
 Bhutan
 Bolivia
-Bosnia Herzegovina
+Bosnia and Herzegovina
 Botswana
 Brazil
 Brunei
 Bulgaria
-Burkina
+Burkina Faso
 Burundi
+Cabo Verde
 Cambodia
 Cameroon
 Canada
-Cape Verde
-Central African Rep
+Central African Republic
 Chad
 Chile
 China
 Colombia
 Comoros
 Congo
-Congo {Democratic Rep}
 Costa Rica
+Cote d'Ivoire
 Croatia
 Cuba
 Cyprus
-Czech Republic
+Czechia
 Denmark
 Djibouti
 Dominica
 Dominican Republic
-East Timor
 Ecuador
 Egypt
 El Salvador
 Equatorial Guinea
 Eritrea
 Estonia
+Eswatini
 Ethiopia
 Fiji
 Finland
@@ -77,19 +77,15 @@ India
 Indonesia
 Iran
 Iraq
-Ireland {Republic}
+Ireland
 Israel
 Italy
-Ivory Coast
 Jamaica
 Japan
 Jordan
 Kazakhstan
 Kenya
 Kiribati
-Korea North
-Korea South
-Kosovo
 Kuwait
 Kyrgyzstan
 Laos
@@ -101,7 +97,6 @@ Libya
 Liechtenstein
 Lithuania
 Luxembourg
-Macedonia
 Madagascar
 Malawi
 Malaysia
@@ -119,7 +114,7 @@ Mongolia
 Montenegro
 Morocco
 Mozambique
-Myanmar, {Burma}
+Myanmar
 Namibia
 Nauru
 Nepal
@@ -128,10 +123,13 @@ New Zealand
 Nicaragua
 Niger
 Nigeria
+North Korea
+North Macedonia
 Norway
 Oman
 Pakistan
 Palau
+Palestine
 Panama
 Papua New Guinea
 Paraguay
@@ -141,14 +139,14 @@ Poland
 Portugal
 Qatar
 Romania
-Russian Federation
+Russia
 Rwanda
-St Kitts & Nevis
-St Lucia
-Saint Vincent & the Grenadines
+Saint Kitts and Nevis
+Saint Lucia
+Saint Vincent and the Grenadines
 Samoa
 San Marino
-Sao Tome & Principe
+Sao Tome and Principe
 Saudi Arabia
 Senegal
 Serbia
@@ -160,12 +158,12 @@ Slovenia
 Solomon Islands
 Somalia
 South Africa
+South Korea
 South Sudan
 Spain
 Sri Lanka
 Sudan
 Suriname
-Swaziland
 Sweden
 Switzerland
 Syria
@@ -173,9 +171,10 @@ Taiwan
 Tajikistan
 Tanzania
 Thailand
+Timor-Leste
 Togo
 Tonga
-Trinidad & Tobago
+Trinidad and Tobago
 Tunisia
 Turkey
 Turkmenistan
@@ -184,7 +183,7 @@ Uganda
 Ukraine
 United Arab Emirates
 United Kingdom
-United States
+United States of America
 Uruguay
 Uzbekistan
 Vanuatu
